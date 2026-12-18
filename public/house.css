@@ -7,6 +7,7 @@ body {
    min-height: 100vh;
    margin: 0;
    background-color: #F8F8F8;
+   font-family:'Metrophobic', sans-serif;
 }
 
 nav {
@@ -22,7 +23,6 @@ nav table {
 }
 
 nav a {
-   font-family:'Metrophobic', sans-serif;
    font-size: 30px;
    color: #f5f5f5;
    text-decoration: none;
@@ -34,7 +34,6 @@ nav a:hover {
 }
 
 nav span {
-   font-family:'Metrophobic', sans-serif;
    font-size: 30px;
    color: #858585;
    text-decoration: none;
@@ -45,7 +44,6 @@ nav span.active {
 }
 
 .housesidetable {
-   font-family:'Metrophobic', sans-serif;
    text-align: left;
    width: 55%;
    display: inline-table;
@@ -58,7 +56,6 @@ nav span.active {
 }
 
 .housepanelbuttongroup {
-   font-family:'Metrophobic', sans-serif;
    text-align: right;
    width: 50%;
    display: inline-table;
@@ -66,7 +63,6 @@ nav span.active {
 }
 
 .housepanelbutton {
-   font-family:'Metrophobic', sans-serif;
    font-weight: 700;
    font-size: 20px;
    text-align: right;
@@ -109,19 +105,16 @@ nav span.active {
 }
 
 .housestatus {
-   font-family: 'Metrophobic', sans-serif;
    font-size: 20px;
    text-align: left;
    display: inline-table;
    color: white;
 }
 .housetitle {
-   font-family: 'Metrophobic', sans-serif;
    font-size: 25px;
    text-align: left;
 }
 .houselabel {
-    font-family: 'Metrophobic', sans-serif;
     font-size: 20px;
     text-align: left;
 }
@@ -132,13 +125,11 @@ nav span.active {
 }
 
 .housewidetable {
-   font-family: 'Metrophobic', sans-serif;
    text-align: left;
    width: 100%;
 }
 
 .housewidetable td {
-   font-family:'Metrophobic', sans-serif;
    font-size: 20px;
    color: black;
 }
@@ -153,7 +144,6 @@ nav span.active {
 }
 
 .houselargeside {
-   font-family:'Metrophobic', sans-serif;
    text-align: left;
    width: 54%;
    display: inline-table;
@@ -173,7 +163,6 @@ button.objectaction {
 }
 
 button {
-   font-family:'Metrophobic', sans-serif;
    font-weight: 500;
    font-size: 20px;
    border: 2px solid #3673ad;
@@ -195,7 +184,6 @@ button {
 }
 
 select, input[type=text], input[type=number] {
-   font-family:'Metrophobic', sans-serif;
    font-weight: 500;
    font-size: 20px;
    border: 2px solid #3673ad;
@@ -206,13 +194,11 @@ select, input[type=text], input[type=number] {
 }
 
 h1 {
-   font-family:'Metrophobic', sans-serif;
    font-weight: 700;
    text-align: center;
 }
 
 a {
-   font-family:'Metrophobic', sans-serif;
    font-size: 20px;
    color: blue;
 }
