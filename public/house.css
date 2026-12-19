@@ -1,5 +1,6 @@
 @import url(http://fonts.googleapis.com/css?family=Metrophobic);
 @import url(http://fonts.googleapis.com/css?family=Delius);
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
 body {
    display: grid;
@@ -124,13 +125,41 @@ nav span.active {
    color: white;
 }
 
+.houseservicetable {
+   text-align: left;
+   width: 100%;
+}
+
+.houseservicetable td {
+   font-family:'Metrophobic', sans-serif;
+   font-size: 18px;
+   color: black;
+}
+
+.houseservicetable th {
+   font-size: 18;
+   color: black;
+}
+
+.houseservicetable tr:nth-child(even) {
+  background-color: #F0F0F0;
+}
+
 .housewidetable {
    text-align: left;
    width: 100%;
 }
 
 .housewidetable td {
-   font-size: 20px;
+   font-family:'Inter', sans-serif;
+   font-variant-numeric: tabular-nums;
+   font-feature-settings: "tnum" 1, "cv05" 1; /* Fallback */
+   font-size: 18px;
+   color: black;
+}
+
+.housewidetable th {
+   font-size: 18;
    color: black;
 }
 
@@ -205,8 +234,17 @@ a {
 
 table {border: 0}
 tr {border: 0}
-th {font-weight: bold; text-align: left; border-bottom: 3px solid #3673ad}
-td {border: 0}
+th {
+   text-align: left;
+   border-bottom: 3px solid #3673ad;
+   font-weight: bold;
+}
+td {
+   border: 0;
+   font-family:'Inter', sans-serif;
+   font-variant-numeric: tabular-nums;
+   font-feature-settings: "tnum" 1, "cv05" 1; /* Fallback */
+}
 
 button.controlOn {
     width: 100%;
